@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440">
+  <title>Sulan focused sidebar beside the active Herdr terminal</title>
+  <rect width="720" height="440" rx="12" fill="#181b1f"/>
+  <rect width="144" height="440" fill="#111316"/>
+  <path d="M144 0v440M144 40h576" stroke="#343b45"/>
+  <g font-family="sans-serif" fill="#d5dce5">
+    <text x="20" y="27" font-size="14">Herdr</text>
+    <text x="20" y="68" font-size="11" fill="#9ca8b8">Spaces</text>
+    <text x="20" y="94" font-size="13">Project</text>
+    <text x="20" y="246" font-size="11" fill="#9ca8b8">Agents</text>
+    <text x="162" y="26" font-size="13">Terminal</text>
+    <text x="520" y="26" font-size="12" fill="#80a8ff">Sulan</text>
+    <text x="582" y="26" font-size="12">Files</text>
+    <text x="637" y="26" font-size="12">Changes</text>
+  </g>
+  <rect x="154" y="50" width="314" height="376" rx="7" fill="#17191c" stroke="#343b45"/>
+  <text x="170" y="76" fill="#d5dce5" font-family="monospace" font-size="12">$ work in your project</text>
+  <rect x="478" y="50" width="232" height="376" rx="7" fill="#181b1f" stroke="#343b45"/>
+  <g font-family="sans-serif" fill="#d5dce5">
+    <text x="492" y="75" font-size="12">Sulan · Project</text>
+    <text x="492" y="104" font-size="12" fill="#80a8ff">Brief</text>
+    <text x="544" y="104" font-size="12" fill="#b0bac7">Chat</text>
+    <text x="492" y="143" font-size="17" font-weight="600">The project in focus.</text>
+  </g>
+  <rect x="492" y="165" width="204" height="62" rx="6" fill="#292d32"/>
+  <g font-family="sans-serif" font-size="12">
+    <text x="504" y="185" fill="#e2b778">Needs your attention</text>
+    <text x="504" y="208" fill="#d5dce5">A clear decision to make</text>
+    <text x="492" y="258" fill="#d5dce5" font-weight="600">Current progress</text>
+    <text x="492" y="313" fill="#d5dce5" font-weight="600">Key conclusion</text>
+    <text x="492" y="368" fill="#d5dce5" font-weight="600">Next step</text>
+  </g>
+  <g stroke="#8d98a8" stroke-width="3" stroke-linecap="round">
+    <path d="M494 273h176M494 285h145M494 328h166M494 340h119M494 383h166"/>
+  </g>
+</svg>
