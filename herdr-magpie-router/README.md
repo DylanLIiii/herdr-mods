@@ -19,8 +19,8 @@
 需要 Node.js 22 或更新版本，运行时没有第三方依赖。
 
 ```sh
-git clone https://github.com/DylanLIiii/herdr-magpie-router.git
-cd herdr-magpie-router
+git clone https://github.com/DylanLIiii/herdr-mods.git
+cd herdr-mods/herdr-magpie-router
 npm start
 ```
 

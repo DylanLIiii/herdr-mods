@@ -25,8 +25,8 @@ Herdr 的原生项目侧栏，以及由本项目 Main 维护的持久账本。�
 项目机器需要 Linux 或 macOS、Python 3.10+ 和 `hc`；桌面机器还需要支持远程 `exec({on})` 的 Herdr App。验证版本为 Herdr App 0.1.14 / hc 0.1.19。运行没有 pip/npm 依赖；Node 仅用于开发测试。新团队配置支持 Worker worktree 隔离和 Coding Hub 角色/路由预设；旧配置在后续派发写任务时也使用独立 worktree，已运行的任务目录保持不变。真实模型与研究检索能力须按目标机器验证。
 
 ```sh
-git clone https://github.com/DylanLIiii/herdr-spaces.git
-cd herdr-spaces
+git clone https://github.com/DylanLIiii/herdr-mods.git
+cd herdr-mods/herdr-spaces
 python3 scripts/install.py
 herdr-app check ~/.config/herdr-app/mods/project
 herdr-app check ~/.config/herdr-app/mods/projects-tabs
@@ -60,8 +60,8 @@ herdr-app do layout.switch '{"name":"projects"}'
 也保留手动安装方式，适合管理员预装或只使用 CLI 的场景：
 
 ```sh
-git clone https://github.com/DylanLIiii/herdr-spaces.git
-cd herdr-spaces
+git clone https://github.com/DylanLIiii/herdr-mods.git
+cd herdr-mods/herdr-spaces
 python3 scripts/install.py --runtime-only
 ```
 

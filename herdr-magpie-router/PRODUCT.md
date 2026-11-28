@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Native Herdr GPUI JavaScript mod with a small Node.js 22+ loopback bridge and no production dependencies; a browser companion remains available. The public repository is DylanLIiii/herdr-magpie-router. Herdr draws the UI and interpolates motion natively.
+Native Herdr GPUI JavaScript mod with a small Node.js 22+ loopback bridge and no production dependencies; a browser companion remains available. The public repository is DylanLIiii/herdr-mods, in the `herdr-magpie-router/` directory. Herdr draws the UI and interpolates motion natively.
 
 ## Users
 

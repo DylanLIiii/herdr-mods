@@ -5,11 +5,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/DylanLIiii/herdr-spaces.git"
+    "url": "https://github.com/DylanLIiii/herdr-mods.git",
+    "directory": "herdr-spaces"
   },
-  "homepage": "https://github.com/DylanLIiii/herdr-spaces",
+  "homepage": "https://github.com/DylanLIiii/herdr-mods/tree/main/herdr-spaces",
   "bugs": {
-    "url": "https://github.com/DylanLIiii/herdr-spaces/issues"
+    "url": "https://github.com/DylanLIiii/herdr-mods/issues"
   },
   "private": true,
   "type": "module",

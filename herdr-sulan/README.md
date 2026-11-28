@@ -21,8 +21,8 @@ Herdr 原生项目侧边栏。回到项目时，先看清**当前结论、工作
 需要 Herdr App、herdr-core (`hc`) 和 **Node.js 22.19+**。Agent 服务使用 npm 运行依赖。
 
 ```sh
-git clone https://github.com/DylanLIiii/herdr-sulan.git
-cd herdr-sulan
+git clone https://github.com/DylanLIiii/herdr-mods.git
+cd herdr-mods/herdr-sulan
 npm ci
 npm run agent
 ```

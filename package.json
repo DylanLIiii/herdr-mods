@@ -2,6 +2,10 @@
   "name": "herdr-mods",
   "private": true,
   "description": "Monorepo for DylanLIiii's Herdr modules",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DylanLIiii/herdr-mods.git"
+  },
   "scripts": {
     "check": "npm run check:magpie-router && npm run check:spaces && npm run check:sulan",
     "test": "npm run test:magpie-router && npm run test:spaces && npm run test:sulan",

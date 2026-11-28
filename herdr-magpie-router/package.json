@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "description": "A read-only Magpie routing observatory and composable Herdr mod",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DylanLIiii/herdr-mods.git",
+    "directory": "herdr-magpie-router"
+  },
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {
