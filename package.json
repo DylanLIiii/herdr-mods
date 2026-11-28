@@ -1,0 +1,18 @@
+{
+  "name": "herdr-mods",
+  "private": true,
+  "description": "Monorepo for DylanLIiii's Herdr modules",
+  "scripts": {
+    "check": "npm run check:magpie-router && npm run check:spaces && npm run check:sulan",
+    "test": "npm run test:magpie-router && npm run test:spaces && npm run test:sulan",
+    "check:magpie-router": "npm run check --prefix herdr-magpie-router",
+    "check:spaces": "npm run check --prefix herdr-spaces",
+    "check:sulan": "npm run check --prefix herdr-sulan",
+    "test:magpie-router": "npm test --prefix herdr-magpie-router",
+    "test:spaces": "npm test --prefix herdr-spaces",
+    "test:sulan": "npm test --prefix herdr-sulan"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}
